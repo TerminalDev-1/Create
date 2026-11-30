@@ -18,7 +18,7 @@ void main() {
     float sun = v_light.y;
     float facing = max(dot(n, Sun), 0.0);
 
-    vec3 sun_light = vec3(1.0, 0.9, 0.74) * 3.1;
+    vec3 sun_light = vec3(1.0, 0.9, 0.76) * 2.5;
     vec3 sky_light = vec3(0.46, 0.6, 0.86) * 1.05;
     vec3 bounce = vec3(0.5, 0.42, 0.3) * 0.42;
     vec3 ambient = mix(bounce, sky_light, n.y * 0.5 + 0.5) * ao;

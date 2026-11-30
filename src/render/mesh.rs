@@ -13,7 +13,7 @@ pub const CHUNK: i32 = 8;
 
 /// Direction toward the sun. Shared with the shaders through a uniform.
 pub fn sun() -> Vec3 {
-    vec3(0.46, 0.74, 0.36).normalize()
+    vec3(0.62, 0.62, 0.08).normalize()
 }
 
 #[repr(C)]

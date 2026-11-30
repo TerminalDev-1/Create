@@ -129,8 +129,8 @@ fn scale(c: [f32; 3], k: f32) -> [f32; 3] {
     [c[0] * k, c[1] * k, c[2] * k]
 }
 
-const GRASS: [f32; 3] = [104.0, 158.0, 66.0];
-const GRASS_DRY: [f32; 3] = [150.0, 170.0, 74.0];
+const GRASS: [f32; 3] = [90.0, 144.0, 60.0];
+const GRASS_DRY: [f32; 3] = [128.0, 154.0, 68.0];
 const EARTH: [f32; 3] = [150.0, 94.0, 66.0];
 
 fn grass(x: i32, y: i32) -> [f32; 3] {
@@ -190,11 +190,11 @@ fn pixel(tile: usize, x: i32, y: i32) -> [f32; 3] {
         // Canopy: clustered leaves with dark gaps between them
         4 => {
             let leaves = noise(fx, fy, 4.0, 51) * 0.65 + noise(fx, fy, 2.0, 52) * 0.35;
-            if leaves < 0.34 {
-                [34.0, 74.0, 46.0]
+            if leaves < 0.3 {
+                [46.0, 92.0, 54.0]
             } else {
-                let light = (leaves - 0.34) / 0.66;
-                mix([62.0, 128.0, 72.0], [118.0, 176.0, 88.0], light * light)
+                let light = (leaves - 0.3) / 0.7;
+                mix([66.0, 128.0, 72.0], [110.0, 166.0, 86.0], light * light)
             }
         }
         // Terracotta bricks with offset rows and soft mortar

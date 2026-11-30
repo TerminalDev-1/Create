@@ -46,7 +46,7 @@ float fbm(vec2 p) {
 
 // Filmic curve (Narkowicz ACES fit), linear in, display out.
 vec3 tonemap(vec3 c) {
-    c *= 0.62;
+    c *= 0.58;
     c = clamp((c * (2.51 * c + 0.03)) / (c * (2.43 * c + 0.59) + 0.14), 0.0, 1.0);
     return pow(c, vec3(1.0 / 2.2));
 }
