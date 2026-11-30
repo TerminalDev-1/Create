@@ -1,0 +1,12 @@
+[package]
+name = "create-sandbox"
+version = "0.1.0"
+edition = "2024"
+description = "Create! — an original voxel building sandbox"
+
+[[bin]]
+name = "create"
+path = "src/main.rs"
+
+[dependencies]
+macroquad = "0.4.16"
